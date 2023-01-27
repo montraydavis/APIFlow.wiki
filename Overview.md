@@ -11,8 +11,8 @@ Using a forward-feed mechanism, APIFlow can execute any number of API endpoints 
 
 For instance, you have a collection of endpoints to fetch and update user account details.`
 
-1. Fetch Users => /api/Users
-2. Fetch User Account Details => /api/Users?Id={User.Id}
+1. Fetch Users => /Users
+2. Fetch User Account Details => /Users?Id={User.Id}
 
 By configuring API Contexts similarly to how you would do in Entity Framework, http requests can be configured to forward inputs from a previously executed endpoint to the next request without needing to wire each request / construct payloads.
 
