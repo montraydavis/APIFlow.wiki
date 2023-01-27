@@ -122,7 +122,7 @@ Returns
 }
 ```
 
-2. Apply forward-feed. `UserInformationContext.Id` gets replaced by an Id from /Users response as specified in `UserInformationContext` class. Variables in the UserInformationContext class get updated as well.
+2. Apply forward-feed. `UserInformationContext.Id` gets replaced by an Id from `/Users` response as specified in `UserInformationContext` class. Variables in the UserInformationContext class get updated as well.
 3. Execute Endpoint https://aef3c493-6ff3-47a2-be7f-150688405f7e.mock.pstmn.io/UserInformation?Id=147586
 
 As you can see, aside from model and context definition, with just a few lines of code you can execute any number of endpoints and not ever have to explicitly construct any HTTP request payloads.
