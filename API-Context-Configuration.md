@@ -36,8 +36,8 @@ For instance, you may want to execute /user/update based on inputs from /users a
 
 ```
 {
-    "Id": 1,
-    "Email": "rand_email_generation@gmail.com"
+    "Id": <user_id>,
+    "Email": <email>
 }
 ```
 
