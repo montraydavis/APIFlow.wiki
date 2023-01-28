@@ -28,7 +28,7 @@ public class User
     public int Id { get; set; }
 }
 
-public class UserContext : ApiContext<List<User>>
+public class UserContext : ApiContext<List<User>, HTTPDataExtender>
 {
     [HttpGet()]
     [Route("https://aef3c493-6ff3-47a2-be7f-150688405f7e.mock.pstmn.io/Users")]
@@ -70,7 +70,7 @@ public class UserInformation
     public int Email { get; set; }
 }
 
-public class UserInformationContext : ApiContext<UserInformation>
+public class UserInformationContext : ApiContext<UserInformation, HTTPDataExtender>
 {
     public override void ConfigureEndpoint(ref string endpoint, EndpointInputModel inputModel, bool randomizedInput = false)
     {
