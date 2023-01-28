@@ -11,7 +11,7 @@ For instance, you may pass /Users {User.Id} to /Users?Id={User.Id}. This can be 
 
 ```
 
-public class UserInformationContext : ApiContext<UserInformation>
+public class UserInformationContext : ApiContext<UserInformation, HTTPDataExtender>
 {
     public override void ConfigureEndpoint(ref string endpoint, EndpointInputModel inputModel, bool randomizedInput = false)
     {
